@@ -16,6 +16,8 @@ Query EPA's [CompTox Chemicals Dashboard](https://comptox.epa.gov/dashboard/) fr
 - **ToxCast bioactivity**, from a public S3 mirror over DuckDB. No API key, no download, no local database.
 - **Live Chemical/Hazard/Exposure lookups**, over EPA's own CCTE REST API. Optional, and requires your own EPA API key.
 
+## Quickstart
+
 ```python
 import scigantic_comptox as comptox
 
