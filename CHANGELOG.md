@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.2
+
+Metadata and docs only, no code change.
+
+- Add a Documentation URL to the package metadata.
+- Add CITATION.cff.
+- README: add a Quickstart heading and a link to the Scigantic catalog.
+- CI: least-privilege token permissions.
+
 ## 0.3.1
 
 - Fix: inside a Jupyter kernel without ipywidgets (the minimal and database
